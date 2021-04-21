@@ -130,7 +130,7 @@ Use reference book, links or videos [here](https://github.com/IT-Club-Pulchowk/C
 The different topics for covering C Programming are as follows. You are expected to read this after you are able to write basic code in C.
 * [Basic Concepts](https://en.cppreference.com/w/c/language/basic_concepts)
 * [Keyword](https://en.cppreference.com/w/c/keyword)
-* [Preprocessor](https://en.cppreference.com/w/c/preprocessor)
+* [Preprocessor](https://en.wikibooks.org/wiki/C_Programming/Preprocessor_directives_and_macros)
 * [Expression](https://en.cppreference.com/w/c/language/expressions)
 * [Declaration](https://en.cppreference.com/w/c/language/declarations)
 * [Initialization](https://en.cppreference.com/w/c/language/initialization)
