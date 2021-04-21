@@ -8,6 +8,7 @@ Welcome to the C-Programming-Guide wiki!
 * [Using debugger](https://github.com/IT-Club-Pulchowk/C-Programming-Guide/wiki/7.-Using-Debugger)
 * [Preprocessor and Macros](https://github.com/IT-Club-Pulchowk/C-Programming-Guide/wiki/8.-Preprocessor-and-Macros)
 * [Libraries](https://github.com/IT-Club-Pulchowk/C-Programming-Guide/wiki/9.-Libraries)
+* [Multiple Files](https://github.com/IT-Club-Pulchowk/C-Programming-Guide/wiki/10.-Multiple-Files)
 * [Array and Pointers](https://github.com/IT-Club-Pulchowk/C-Programming-Guide/wiki/10.-Array-and-Pointers)
 * [Struct, Union and Memory Layout](https://github.com/IT-Club-Pulchowk/C-Programming-Guide/wiki/11.-Struct,-Union-and-Memory-Layout)
 * [Dynamic Memory Allocation](https://github.com/IT-Club-Pulchowk/C-Programming-Guide/wiki/12.-Dynamic-Memory-Allocation)
